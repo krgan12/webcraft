@@ -18,11 +18,18 @@ const projects = [
     description: 'ChatGPT clone site that behaves and responds like the original.',
     link: 'https://chatgpt-clone-coral-chi.vercel.app/',
   },
+  // {
+  //   type: 'Sheridan College Bank App',
+  //   image: 'bank.png',
+  //   description: 'Enterprise application for Sheridan banking. Focused primarily on back-end.',
+  //   link: 'https://bankofsheridan1.azurewebsites.net/',
+  // },
   {
-    type: 'Sheridan College Bank App',
-    image: 'bank.png',
-    description: 'Enterprise application for Sheridan banking. Focused primarily on back-end.',
-    link: 'https://bankofsheridan1.azurewebsites.net/',
+    type: 'Junk Removal Site',
+    image: 'junk-removal-image.png',
+    // description: 'JunkBGone is a responsive junk removal service website designed to connect customers with professional waste removal solutions across the Greater Oakville area. It features a modern, user-friendly interface showcasing available services, service areas, company information, and an integrated contact form that allows customers to conveniently request free quotes for residential and commercial junk removal.'
+    description: 'A responsive junk removal website connecting customers with professional residential and commercial junk removal services. Features include service listings, service areas, company information, and a contact form for requesting free quotes.',
+    link: 'https://junk-removal-site2.vercel.app/'
   },
   {
     type: 'Tulos E-commerce site',

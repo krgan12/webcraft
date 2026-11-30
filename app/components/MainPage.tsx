@@ -20,11 +20,6 @@ export default function MainPage() {
                 <Page1 />
             </section>
 
-            {/* About Section */}
-            {/* <section id="about" className="min-h-screen">
-                <About />
-            </section> */}
-
             {/* Services Section */}
             <section id="services" className="min-h-screen">
                 <Services />
