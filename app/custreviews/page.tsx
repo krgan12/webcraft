@@ -52,7 +52,28 @@ export default function page() {
                   </p>
                 </div>
 
-            </div>          
+            </div>  
+
+             <div className="bg-white border border-gray-200 rounded-lg p-4 flex flex-col shadow">
+              <div className="flex items-center mb-4 text-left">
+                <img src="erle.png" alt="t1" className="w-12 h-12 rounded-full mr-4 object-cover"/>
+                <div>
+                  <p className="font-semibold text-lg text-gray-900">Sarah Johnson</p>
+                  <p className="text-sm text-gray-600">Restaurant Owner</p>
+                </div>
+              </div>
+
+                <div className="flex-grow mb-4">
+                  <p className="text-gray-800 text-lg leading-relaxed">
+                    "WebCraft transformed our online presence completely. Our new website has
+                    increased our bookings by 40%!"
+                  </p>
+                </div>
+
+
+            </div>
+            
+                    
 
           </div>
 
