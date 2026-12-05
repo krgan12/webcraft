@@ -41,7 +41,7 @@ export default function page() {
                 <img src="erle.png" alt="t2" className="w-12 h-12 rounded-full mr-4 object-cover"/>
                 <div>
                   <p className="font-semibold text-lg text-gray-900">Mike Chen</p>
-                  <p className="text-sm text-gray-600">Tech Consultant</p>
+                  <p className="text-sm text-gray-600">Tech Consultant - CEO of Tulos</p>
                 </div>
               </div>
 
@@ -58,15 +58,16 @@ export default function page() {
               <div className="flex items-center mb-4 text-left">
                 <img src="erle.png" alt="t1" className="w-12 h-12 rounded-full mr-4 object-cover"/>
                 <div>
-                  <p className="font-semibold text-lg text-gray-900">Sarah Johnson</p>
-                  <p className="text-sm text-gray-600">Restaurant Owner</p>
+                  <p className="font-semibold text-lg text-gray-900">Max Helliod</p>
+                  <p className="text-sm text-gray-600">ML Entrepreneur</p>
                 </div>
               </div>
 
                 <div className="flex-grow mb-4">
                   <p className="text-gray-800 text-lg leading-relaxed">
-                    "WebCraft transformed our online presence completely. Our new website has
-                    increased our bookings by 40%!"
+                    "ChatGPT has given me several issues when I tried using it. I became incredibly fed up with the website and their premium subscriptions.
+                    That is when WebCraft reached out to me and proposed making a new application where I had more model freedom, increased tokens, and more customization compared to the original site.
+                    Thank you WebCraft!"
                   </p>
                 </div>
 
